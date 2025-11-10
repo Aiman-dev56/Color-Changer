@@ -1,0 +1,7 @@
+.backgro{
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.5);
+    height: 30vh;
+    padding: 30px;
+    background-color: rgb(185, 199, 199);
+    border-radius: 20px;
+}
